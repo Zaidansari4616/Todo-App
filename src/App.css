@@ -5,4 +5,49 @@
   text-align: center;
 }
 
+input{
+  width: 40vw;
+  padding: 10px;
+  font-size: 20px;
+  border: none;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
 
+button{
+  margin-left: 10px;
+}
+
+.btnEdit{
+  background-color: rgb(77, 157, 197);
+   margin-bottom: 20px;
+}
+
+.btnDelete{
+  background-color: red;
+  margin-bottom: 20px;
+}
+
+.buttons{
+  margin-top: 30px;
+}
+
+
+
+.todoTable {
+  width: 70%;
+  margin: auto;
+  border-collapse: collapse;
+}
+
+.todoTable th,
+.todoTable td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+}
+
+.todoTable th {
+  background-color: #333;
+  color: white;
+}
